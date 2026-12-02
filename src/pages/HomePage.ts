@@ -1,5 +1,7 @@
 import { Page, Locator, expect } from '@playwright/test';
 import AdminPage from './AdminPage';
+import logger from '../utils/LoggerUtil';
+import SystemUsersPage from './SystemUsersPage';
 
 export default class HomePage {
     private readonly page: Page;
@@ -14,10 +16,14 @@ export default class HomePage {
         async expectAdminLinkVisible(): Promise<void> {
     await this.page.waitForLoadState('networkidle');
     await expect(this.AdminTitleLocator).toBeVisible();
+    logger.info('Admin link is visible on the Home page');
 }
 
-async navigateToAdmin(): Promise<AdminPage> {
+async navigateToSystemUsers(): Promise<SystemUsersPage> {
     await this.AdminTitleLocator.click();
-    return new AdminPage(this.page);
+    await this.page.waitForURL('**/admin/viewSystemUsers');
+    await expect(this.page.getByRole('heading', { name: 'System Users' })).toBeVisible();
+    logger.info('Navigated to System Users page');
+    return new SystemUsersPage(this.page);
 }
 }

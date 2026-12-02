@@ -1,0 +1,30 @@
+2026-11-16T18:58:04+05:00 [ERROR]: Login Test failed: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Admin' })
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByRole('link', { name: 'Admin' }) with timeout 5000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Admin' })[22m
+
+2026-11-17T19:18:57+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: [31mTest timeout of 30000ms exceeded.[39m
+2026-11-17T19:24:15+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+Locator: locator('.oxd-toast')
+Expected substring: [32m"Successfully Saved"[39m
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toContainText" locator('.oxd-toast') with timeout 5000ms[22m
+[2m  - waiting for locator('.oxd-toast')[22m
+
+2026-11-17T20:01:32+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: Error: locator.click: Error: strict mode violation: getByRole('listbox').getByRole('option', { name: 'Charles  Carter', exact: true }) resolved to 2 elements:
+    1) <div role="option" data-v-da59eaf4="" data-v-390abb6d="" class="oxd-autocomplete-option">…</div> aka getByRole('option', { name: 'Charles Carter' }).first()
+    2) <div role="option" data-v-da59eaf4="" data-v-390abb6d="" class="oxd-autocomplete-option">…</div> aka getByRole('option', { name: 'Charles Carter' }).nth(1)
+
+Call log:
+[2m  - waiting for getByRole('listbox').getByRole('option', { name: 'Charles  Carter', exact: true })[22m
+

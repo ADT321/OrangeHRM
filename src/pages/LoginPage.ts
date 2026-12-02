@@ -23,7 +23,7 @@ export default class LoginPage {
       await this.usernameInput.fill(username);
       logger.info(`Username entered: ${username}`);
       await this.passwordInput.fill(password);
-      console.log(`Password entered: ${password}`);
+      console.log(`Password entered:`);
       await this.loginButton.click();
       console.log('Login button clicked');
       return new HomePage(this.page);

@@ -13,7 +13,9 @@ jobs:
         run: npm ci
 
       - name: Run Playwright tests
-        run: npx playwright test Loginhome.spec.ts
+        run: npx playwright test
+        env:
+          NODE_ENV: qa
 
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}

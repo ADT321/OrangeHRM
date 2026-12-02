@@ -4,6 +4,7 @@
     "module": "commonjs",
     "types": ["node"],
     "esModuleInterop": true,
+    "resolveJsonModule": true,
     "strict": true
   }
 }

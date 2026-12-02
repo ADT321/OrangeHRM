@@ -47,10 +47,31 @@ export default defineConfig({
     //  use: { ...devices['Desktop Chrome'] },
    // },
 
+     {
+    name: 'setup',
+    testMatch: /auth\.setup\.ts/,
+    use: { channel: 'chrome' },
+  },
+
+  //{
+   // name: 'chromium',
+   // use: {
+    //  ...devices['Desktop Chrome'],
+     // channel: 'chrome',
+      //storageState: 'playwright/.auth/user.json',
+   // },
+    //dependencies: ['setup'],
+ // },
     {
   name: 'chromium',
-  use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+  use: {
+    ...devices['Desktop Chrome'],
+    channel: 'chrome',
+    storageState: 'playwright/.auth/user.json',
+  },
+  dependencies: ['setup'],
 },
+
     //{
       //name: 'firefox',
       //use: { ...devices['Desktop Firefox'] },

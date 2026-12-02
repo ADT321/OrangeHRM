@@ -11,6 +11,10 @@ export default class AdminPage {
     private readonly confirmpasswordlocator: Locator;
     private readonly savelocator: Locator;
 
+   // locator('div').filter({ hasText: /^-- Select --$/ }).nth(2)
+   //getByRole('textbox', { name: 'Type for hints...' })
+   //getByText('Employee Name')
+   
 
     constructor(page: Page) {
         this.page = page;

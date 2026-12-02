@@ -2,3 +2,156 @@
 2026-09-24T15:24:21+05:00 [INFO]: Login successful
 2026-09-24T15:41:44+05:00 [INFO]: Username entered: Admin
 2026-09-24T15:41:44+05:00 [INFO]: Login successful
+2026-09-25T14:55:43+05:00 [INFO]: Username entered: Admin
+2026-10-07T18:13:30+05:00 [INFO]: Username entered: Admin
+2026-10-07T18:13:30+05:00 [INFO]: Username entered: Admin
+2026-10-07T18:13:30+05:00 [INFO]: Login successful
+2026-10-07T18:13:30+05:00 [INFO]: change commit for auto CICD
+2026-10-07T18:13:33+05:00 [INFO]: Admin link is visible on the Home page
+2026-10-07T18:13:34+05:00 [INFO]: Navigated to Admin page
+2026-10-08T16:54:00+05:00 [INFO]: Username entered: Admin
+2026-10-08T16:54:01+05:00 [INFO]: Login successful
+2026-10-08T16:54:01+05:00 [INFO]: change commit for auto CICD
+2026-10-08T16:54:01+05:00 [INFO]: Username entered: Admin
+2026-10-08T16:54:02+05:00 [INFO]: Login successful
+2026-10-08T16:54:02+05:00 [INFO]: change commit for auto CICD
+2026-10-08T16:54:03+05:00 [INFO]: Admin link is visible on the Home page
+2026-10-08T16:54:04+05:00 [INFO]: Admin link is visible on the Home page
+2026-10-08T16:54:04+05:00 [INFO]: Navigated to Admin page
+2026-10-08T16:54:05+05:00 [INFO]: Navigated to Admin page
+2026-10-08T17:06:08+05:00 [INFO]: Username entered: Admin
+2026-10-08T17:06:08+05:00 [INFO]: Login successful
+2026-10-08T17:06:08+05:00 [INFO]: change commit for auto CICD
+2026-10-08T17:06:11+05:00 [INFO]: Admin link is visible on the Home page
+2026-10-08T17:06:12+05:00 [INFO]: Navigated to Admin page
+2026-11-16T16:22:12+05:00 [INFO]: Username entered: Admin
+2026-11-16T16:22:12+05:00 [INFO]: Login successful
+2026-11-16T16:22:21+05:00 [INFO]: Admin link is visible on the Home page
+2026-11-16T16:22:24+05:00 [INFO]: Navigated to Admin page
+2026-11-16T16:39:52+05:00 [INFO]: Username entered: Admin
+2026-11-16T16:39:52+05:00 [INFO]: Login successful
+2026-11-16T16:39:55+05:00 [INFO]: Admin link is visible on the Home page
+2026-11-16T16:39:56+05:00 [INFO]: Navigated to Admin page
+2026-11-16T18:57:55+05:00 [INFO]: Username entered: Admin
+2026-11-16T18:57:55+05:00 [INFO]: Login successful
+2026-11-16T18:58:04+05:00 [ERROR]: Login Test failed: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByRole('link', { name: 'Admin' })
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByRole('link', { name: 'Admin' }) with timeout 5000ms[22m
+[2m  - waiting for getByRole('link', { name: 'Admin' })[22m
+
+2026-11-16T19:25:13+05:00 [INFO]: Username entered: Admin
+2026-11-16T19:25:13+05:00 [INFO]: Login successful
+2026-11-16T19:25:16+05:00 [INFO]: Admin link is visible on the Home page
+2026-11-16T19:25:18+05:00 [INFO]: Navigated to Admin page
+2026-11-17T12:44:20+05:00 [INFO]: Username entered: Admin
+2026-11-17T13:09:38+05:00 [INFO]: Username entered: Admin
+2026-11-17T13:09:50+05:00 [INFO]: Admin link is visible on the Home page
+2026-11-17T13:09:51+05:00 [INFO]: Navigated to Admin page
+2026-11-17T15:04:46+05:00 [INFO]: Username entered: Admin
+2026-11-17T15:05:05+05:00 [INFO]: Admin link is visible on the Home page
+2026-11-17T15:05:06+05:00 [INFO]: Navigated to System Users page
+2026-11-17T15:05:06+05:00 [INFO]: Searched user: ZZtest999, Admin, Enabled
+2026-11-17T15:05:09+05:00 [INFO]: No Records Found message displayed
+2026-11-17T15:05:09+05:00 [INFO]: Navigated to System Users page
+2026-11-17T15:22:29+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T15:22:50+05:00 [INFO] [w2 | Search non-existing user shows No Records Found]: Navigated to System Users page
+2026-11-17T15:22:51+05:00 [INFO] [w2 | Search non-existing user shows No Records Found]: Searched user: ZZtest999, Admin, Enabled
+2026-11-17T15:22:51+05:00 [INFO] [w1 | Open Admin with saved login]: Admin link is visible on the Home page
+2026-11-17T15:22:52+05:00 [INFO] [w2 | Search non-existing user shows No Records Found]: No Records Found message displayed
+2026-11-17T15:22:55+05:00 [INFO] [w1 | Open Admin with saved login]: Navigated to System Users page
+2026-11-17T19:18:23+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T19:18:35+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to System Users page
+2026-11-17T19:18:57+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: [31mTest timeout of 30000ms exceeded.[39m
+2026-11-17T19:23:57+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T19:24:08+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to System Users page
+2026-11-17T19:24:08+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to Add User page
+2026-11-17T19:24:08+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role dropdown opened
+2026-11-17T19:24:08+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role selected: ESS
+2026-11-17T19:24:09+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee name search entered: Charles
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee selected: Charles  Carter
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status dropdown opened
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status selected: Enabled
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Username entered: auto_1794925443788
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Password entered
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Confirm password entered
+2026-11-17T19:24:10+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Save button clicked
+2026-11-17T19:24:15+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainText[2m([22m[32mexpected[39m[2m)[22m failed
+
+Locator: locator('.oxd-toast')
+Expected substring: [32m"Successfully Saved"[39m
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toContainText" locator('.oxd-toast') with timeout 5000ms[22m
+[2m  - waiting for locator('.oxd-toast')[22m
+
+2026-11-17T19:37:26+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T19:37:37+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to System Users page
+2026-11-17T19:37:38+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to Add User page
+2026-11-17T19:37:38+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role dropdown opened
+2026-11-17T19:37:38+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role selected: ESS
+2026-11-17T19:37:38+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee name search entered: Charles
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee selected: Charles  Carter
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status dropdown opened
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status selected: Enabled
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Username entered: auto_1794926254378
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Password entered
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Confirm password entered
+2026-11-17T19:37:39+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Save button clicked
+2026-11-17T19:37:44+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User created successfully
+2026-11-17T19:37:44+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Searched user: auto_1794926254378, ESS, Enabled
+2026-11-17T19:37:45+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User found in results: auto_1794926254378
+2026-11-17T20:01:10+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T20:01:20+05:00 [INFO] [w2 | Open Admin with saved login]: Admin link is visible on the Home page
+2026-11-17T20:01:21+05:00 [INFO] [w4 | Login Test]: Username entered: Admin
+2026-11-17T20:01:27+05:00 [INFO] [w2 | Open Admin with saved login]: Navigated to System Users page
+2026-11-17T20:01:28+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: Navigated to System Users page
+2026-11-17T20:01:28+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: Searched user: ZZtest999, Admin, Enabled
+2026-11-17T20:01:28+05:00 [INFO] [w4 | Login Test]: Admin link is visible on the Home page
+2026-11-17T20:01:28+05:00 [INFO] [w4 | Login Test]: Login successful
+2026-11-17T20:01:29+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to System Users page
+2026-11-17T20:01:30+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: No Records Found message displayed
+2026-11-17T20:01:30+05:00 [INFO] [w4 | Login Test]: Navigated to System Users page
+2026-11-17T20:01:30+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to Add User page
+2026-11-17T20:01:30+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role dropdown opened
+2026-11-17T20:01:30+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role selected: ESS
+2026-11-17T20:01:30+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee name search entered: Charles
+2026-11-17T20:01:32+05:00 [ERROR] [w1 | Add a new ESS user and find it in search]: Add a new ESS user and find it in search failed: Error: locator.click: Error: strict mode violation: getByRole('listbox').getByRole('option', { name: 'Charles  Carter', exact: true }) resolved to 2 elements:
+    1) <div role="option" data-v-da59eaf4="" data-v-390abb6d="" class="oxd-autocomplete-option">…</div> aka getByRole('option', { name: 'Charles Carter' }).first()
+    2) <div role="option" data-v-da59eaf4="" data-v-390abb6d="" class="oxd-autocomplete-option">…</div> aka getByRole('option', { name: 'Charles Carter' }).nth(1)
+
+Call log:
+[2m  - waiting for getByRole('listbox').getByRole('option', { name: 'Charles  Carter', exact: true })[22m
+
+2026-11-17T20:08:24+05:00 [INFO] [w0 | authenticate]: Username entered: Admin
+2026-11-17T20:08:38+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to System Users page
+2026-11-17T20:08:39+05:00 [INFO] [w2 | Open Admin with saved login]: Admin link is visible on the Home page
+2026-11-17T20:08:39+05:00 [INFO] [w4 | Login Test]: Username entered: Admin
+2026-11-17T20:08:40+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Navigated to Add User page
+2026-11-17T20:08:40+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role dropdown opened
+2026-11-17T20:08:40+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User Role selected: ESS
+2026-11-17T20:08:40+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee name search entered: Charles
+2026-11-17T20:08:41+05:00 [INFO] [w2 | Open Admin with saved login]: Navigated to System Users page
+2026-11-17T20:08:41+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: Navigated to System Users page
+2026-11-17T20:08:41+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: Searched user: ZZtest999, Admin, Enabled
+2026-11-17T20:08:42+05:00 [INFO] [w3 | Search non-existing user shows No Records Found]: No Records Found message displayed
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Employee selected: Charles  Carter
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status dropdown opened
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Status selected: Enabled
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Username entered: auto_1794928114604
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Password entered
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Confirm password entered
+2026-11-17T20:08:42+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Save button clicked
+2026-11-17T20:08:44+05:00 [INFO] [w4 | Login Test]: Admin link is visible on the Home page
+2026-11-17T20:08:44+05:00 [INFO] [w4 | Login Test]: Login successful
+2026-11-17T20:08:47+05:00 [INFO] [w4 | Login Test]: Navigated to System Users page
+2026-11-17T20:08:49+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User created successfully
+2026-11-17T20:08:50+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: Searched user: auto_1794928114604, ESS, Enabled
+2026-11-17T20:08:52+05:00 [INFO] [w1 | Add a new ESS user and find it in search]: User found in results: auto_1794928114604
